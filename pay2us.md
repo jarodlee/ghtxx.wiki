@@ -1,0 +1,3 @@
+通过支付宝alipay支持我们：![我的支付宝收款码](https://user-images.githubusercontent.com/3014220/56937548-d86a7080-6b2f-11e9-95b8-e2706e3ea23e.jpg)
+
+通过微信wechat支持我们：![我的微信收款码](https://user-images.githubusercontent.com/3014220/56937285-78bf9580-6b2e-11e9-8850-72b270d86294.png)
