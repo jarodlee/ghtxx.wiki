@@ -1,0 +1,1 @@
+![pay2us4wechat](https://user-images.githubusercontent.com/3014220/56937943-f5a03e80-6b31-11e9-83b4-abefbdd8b4a5.png)
