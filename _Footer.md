@@ -1,1 +1,1 @@
-我的教学邮箱是lxj@ghtxx.cn，欢迎与我交流。也欢迎大家访问我们的学校网站https://i.ghtxx.cn ，感谢github提供的支持。
+我的教学邮箱是lxj@ghtxx.cn，也欢迎大家访问我们的学校网站https://i.ghtxx.cn ，感谢github提供的支持。
